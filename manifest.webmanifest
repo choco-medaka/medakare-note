@@ -1,0 +1,16 @@
+{
+  "name": "メダカレ飼育ノート",
+  "short_name": "メダカレ",
+  "description": "メダカの累代（ライン・世代・種親・子ども）と飼育日誌を、写真と特定遺伝子で記録するノート",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f9f8",
+  "theme_color": "#3a7ebf",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
